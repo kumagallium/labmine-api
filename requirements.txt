@@ -7,7 +7,7 @@ django-cleanup==5.1.0
 django-cors-headers==3.7.0
 django-mysql==3.11.1
 djangorestframework==3.9.4
-djangorestframework-simplejwt==4.6.0
+djangorestframework-simplejwt==5.5.1
 idna==2.10
 importlib-metadata==3.4.0
 itypes==1.2.0
